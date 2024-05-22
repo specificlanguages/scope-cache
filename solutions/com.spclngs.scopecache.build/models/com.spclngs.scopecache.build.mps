@@ -98,6 +98,9 @@
         <property id="5253498789149547713" name="reexport" index="3bR36h" />
         <reference id="5253498789149547705" name="module" index="3bR37D" />
       </concept>
+      <concept id="763829979718664966" name="jetbrains.mps.build.mps.structure.BuildMps_ModuleResources" flags="ng" index="3rtmxn">
+        <child id="763829979718664967" name="files" index="3rtmxm" />
+      </concept>
       <concept id="4278635856200817744" name="jetbrains.mps.build.mps.structure.BuildMps_ModuleModelRoot" flags="ng" index="1BupzO">
         <property id="8137134783396907368" name="convert2binary" index="1Hdu6h" />
         <property id="8137134783396676838" name="extracted" index="1HemKv" />
@@ -215,6 +218,21 @@
           <ref role="3bR37D" to="ffeo:7Kfy9QB6LfQ" resolve="jetbrains.mps.kernel" />
         </node>
       </node>
+      <node concept="3rtmxn" id="7QfbtACJOGV" role="3bR31x">
+        <node concept="3LXTmp" id="7QfbtACJOGW" role="3rtmxm">
+          <node concept="3qWCbU" id="7QfbtACJOGX" role="3LXTna">
+            <property role="3qWCbO" value="icons/**, resources/**" />
+          </node>
+          <node concept="55IIr" id="7QfbtACJOGY" role="3LXTmr">
+            <node concept="2Ry0Ak" id="7QfbtACJOGZ" role="iGT6I">
+              <property role="2Ry0Am" value="solutions" />
+              <node concept="2Ry0Ak" id="7QfbtACJOH0" role="2Ry0An">
+                <property role="2Ry0Am" value="com.spclngs.scopecache" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
     <node concept="1E1JtA" id="4_WQqUQnJkd" role="3989C9">
       <property role="BnDLt" value="true" />
@@ -254,6 +272,21 @@
           </node>
           <node concept="3qWCbU" id="4_WQqUQnJl4" role="3LXTna">
             <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+          </node>
+        </node>
+      </node>
+      <node concept="3rtmxn" id="7QfbtACJOH2" role="3bR31x">
+        <node concept="3LXTmp" id="7QfbtACJOH3" role="3rtmxm">
+          <node concept="3qWCbU" id="7QfbtACJOH4" role="3LXTna">
+            <property role="3qWCbO" value="icons/**, resources/**" />
+          </node>
+          <node concept="55IIr" id="7QfbtACJOH5" role="3LXTmr">
+            <node concept="2Ry0Ak" id="7QfbtACJOH6" role="iGT6I">
+              <property role="2Ry0Am" value="solutions" />
+              <node concept="2Ry0Ak" id="7QfbtACJOH7" role="2Ry0An">
+                <property role="2Ry0Am" value="com.spclngs.scopecache.build" />
+              </node>
+            </node>
           </node>
         </node>
       </node>

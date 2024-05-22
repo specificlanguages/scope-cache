@@ -1,1 +1,8 @@
 rootProject.name = "scope-cache"
+
+pluginManagement {
+    repositories {
+        maven(url = "https://artifacts.itemis.cloud/repository/maven-mps")
+        gradlePluginPortal()
+    }
+}

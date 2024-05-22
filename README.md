@@ -1,6 +1,6 @@
 [![](https://jitpack.io/v/com.spclngs/scope-cache.svg)](https://jitpack.io/#com.spclngs/scope-cache)
 
-# Scope Cache for MPS 2021.3
+# Scope Cache for MPS 2022.3
 
 Speed up reference checks on large models by caching scopes. Inspired by the built-in scope cache in MPS 2021.2
 (`EvaluateScopeContext`) but different.
@@ -15,7 +15,7 @@ following coordinates:
 ```xml
 <groupId>com.spclngs</groupId>
 <artifactId>scope-cache</artifactId>
-<version>3.0.0</version>
+<version>5.0.0</version>
 <type>zip</type>
 ```
 
@@ -30,12 +30,12 @@ The cache has no eviction mechanism apart from being cleared after the read acti
 
 ## Versioning
 
-Version 4.x supports MPS 2021.3.
+Version 5.x supports MPS 2022.3.
 
 ## Tips
 
-* Avoid `ListScope` class in MPS 2021.1 and use `NamedElementsScope` instead as its `contains` implementation is faster.
-* It might make sense to convert a sequence into a set to speed up `Scope#contains` even more.
+* It might make sense to convert a sequence into a set when passing it to `ListScope` or `NamedElementsScope` to speed
+  up `Scope#contains`.
 
 ## Example code
 
@@ -115,7 +115,6 @@ an obvious conclusion is to cache the scopes, at least for the duration of a mod
 with such a scope cache. It is only active during a single read action and gets cleared afterwards but this is enough
 to speed up model checking on large models.
 
-The MPS 2021.2 scope cache is however not usable in lower MPS versions. What's more, it is only usable in the
-constraints aspect, and not when implementing a `ScopeProvider`.
+However, the MPS 2021.2 scope cache is only usable in the constraints aspect, and not when implementing a `ScopeProvider`.
 
-**This project aims to bring the benefits of scope caching to earlier MPS versions and `ScopeProvider`s.**
+**This project aims to bring the benefits of scope caching to `ScopeProvider`s.**

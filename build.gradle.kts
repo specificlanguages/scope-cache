@@ -1,19 +1,19 @@
 plugins {
-    id("com.specificlanguages.mps") version "1.3.0"
+    id("com.specificlanguages.mps") version "1.7.0"
     `maven-publish`
 }
 
 repositories {
-    maven(url = "https://projects.itemis.de/nexus/content/repositories/mbeddr")
+    maven(url = "https://artifacts.itemis.cloud/repository/maven-mps")
     mavenCentral()
 }
 
 dependencies {
-    "mps"("com.jetbrains:mps:2021.3.2")
+    "mps"("com.jetbrains:mps:2022.3.1")
 }
 
 group = "com.spclngs"
-version = "4.0.0"
+version = "5.0.0"
 
 publishing {
     publications {
