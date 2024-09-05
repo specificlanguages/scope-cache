@@ -1,5 +1,5 @@
 plugins {
-    id("com.specificlanguages.mps") version "1.7.0"
+    id("com.specificlanguages.mps") version "1.8.0"
     `maven-publish`
 }
 
@@ -9,11 +9,11 @@ repositories {
 }
 
 dependencies {
-    "mps"("com.jetbrains:mps:2022.3.1")
+    "mps"("com.jetbrains:mps:2023.2.1")
 }
 
 group = "com.spclngs"
-version = "5.0.0"
+version = "6.0.0"
 
 publishing {
     publications {

@@ -1,6 +1,6 @@
 [![](https://jitpack.io/v/com.spclngs/scope-cache.svg)](https://jitpack.io/#com.spclngs/scope-cache)
 
-# Scope Cache for MPS 2022.3
+# Scope Cache for MPS 2023.2
 
 Speed up reference checks on large models by caching scopes. Inspired by the built-in scope cache in MPS 2021.2
 (`EvaluateScopeContext`) but different.
@@ -15,7 +15,7 @@ following coordinates:
 ```xml
 <groupId>com.spclngs</groupId>
 <artifactId>scope-cache</artifactId>
-<version>5.0.0</version>
+<version>6.0.0</version>
 <type>zip</type>
 ```
 
@@ -30,7 +30,7 @@ The cache has no eviction mechanism apart from being cleared after the read acti
 
 ## Versioning
 
-Version 5.x supports MPS 2022.3.
+Version 6.x supports MPS 2023.2.
 
 ## Tips
 
