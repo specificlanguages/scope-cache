@@ -9,11 +9,11 @@ repositories {
 }
 
 dependencies {
-    "mps"("com.jetbrains:mps:2023.2.1")
+    "mps"("com.jetbrains:mps:2024.1.1")
 }
 
 group = "com.spclngs"
-version = "6.0.0"
+version = "7.0.0"
 
 publishing {
     publications {
