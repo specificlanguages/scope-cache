@@ -1,5 +1,3 @@
-[![](https://jitpack.io/v/com.spclngs/scope-cache.svg)](https://jitpack.io/#com.spclngs/scope-cache)
-
 # Scope Cache for MPS 2024.1
 
 Speed up reference checks on large models by caching scopes. Inspired by the built-in scope cache in MPS 2021.2
@@ -7,17 +5,18 @@ Speed up reference checks on large models by caching scopes. Inspired by the bui
 
 # How to use it?
 
-The library is available as a Maven package from
-[GitHub Packages](https://github.com/orgs/specificlanguages/packages?repo_name=scope-cache) and
-[JitPack](https://jitpack.io/#com.spclngs/scope-cache) under the
-following coordinates:
+The library is available as a Maven package from Maven Central under the following coordinates:
 
 ```xml
-<groupId>com.spclngs</groupId>
-<artifactId>scope-cache</artifactId>
-<version>7.0.0</version>
-<type>zip</type>
+<dependency>
+    <groupId>com.specificlanguages.scope-cache</groupId>
+    <artifactId>scope-cache</artifactId>
+    <version>7.0.0</version>
+    <type>zip</type>
+</dependency>
 ```
+
+or, in Gradle notation, `com.specificlanguages.scope-cache:scope-cache:7.0.0`.
 
 `com.spclngs.ScopeCache` is a static class that contains one method, `cache`, that takes a key and a function to compute
 the scope. The cache is only active during a read action and is cleared when the read action finishes. If the cache is
