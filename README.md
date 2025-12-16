@@ -1,4 +1,4 @@
-# Scope Cache for MPS 2024.1
+# Scope Cache for MPS 2025.1
 
 Speed up reference checks on large models by caching scopes. Inspired by the built-in scope cache in MPS 2021.2
 (`EvaluateScopeContext`) but different.
@@ -11,12 +11,12 @@ The library is available as a Maven package from Maven Central under the followi
 <dependency>
     <groupId>com.specificlanguages.scope-cache</groupId>
     <artifactId>scope-cache</artifactId>
-    <version>7.0.0</version>
+    <version>8.0.0</version>
     <type>zip</type>
 </dependency>
 ```
 
-or, in Gradle notation, `com.specificlanguages.scope-cache:scope-cache:7.0.0`.
+or, in Gradle notation, `com.specificlanguages.scope-cache:scope-cache:8.0.0`.
 
 `com.spclngs.ScopeCache` is a static class that contains one method, `cache`, that takes a key and a function to compute
 the scope. The cache is only active during a read action and is cleared when the read action finishes. If the cache is
@@ -29,7 +29,7 @@ The cache has no eviction mechanism apart from being cleared after the read acti
 
 ## Versioning
 
-Version 7.x supports MPS 2024.1.
+Version 8.x supports MPS 2025.1.
 
 ## Tips
 

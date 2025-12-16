@@ -12,8 +12,8 @@ repositories {
 }
 
 dependencies {
-    mps("com.jetbrains:mps:2024.1.1")
-    jbr("com.jetbrains.jdk:jbr_jcef:17.0.11-b1207.30")
+    mps("com.jetbrains:mps:2025.1.1")
+    jbr("com.jetbrains.jdk:jbr_jcef:21.0.8-b1138.52")
 }
 
 mpsDefaults {
@@ -21,7 +21,7 @@ mpsDefaults {
 }
 
 group = "com.specificlanguages.scope-cache"
-version = "7.0.0"
+version = "8.0.0"
 
 // Empty jar for fulfilling Maven Central requirements
 val sourcesJar by tasks.registering(Jar::class) {
