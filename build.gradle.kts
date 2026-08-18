@@ -4,8 +4,6 @@ plugins {
     id("com.specificlanguages.mps") version "2.1.0"
     `maven-publish`
     signing
-    id("com.gradleup.nmcp") version "1.6.1"
-    id("com.gradleup.nmcp.aggregation") version "1.6.1"
 }
 
 repositories {
@@ -84,16 +82,4 @@ publishing {
 
 signing {
     sign(publishing.publications)
-}
-
-nmcpAggregation {
-    centralPortal {
-        username = providers.gradleProperty("sonatypeCentralUsername")
-        password = providers.gradleProperty("sonatypeCentralPassword")
-        publishingType = "USER_MANAGED"
-    }
-}
-
-dependencies {
-    nmcpAggregation(project)
 }

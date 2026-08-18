@@ -6,3 +6,15 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
+
+plugins {
+    id("com.gradleup.nmcp.settings").version("1.6.1")
+}
+
+nmcpSettings {
+    centralPortal {
+        username = providers.gradleProperty("sonatypeCentralUsername")
+        password = providers.gradleProperty("sonatypeCentralPassword")
+        publishingType = "USER_MANAGED"
+    }
+}
