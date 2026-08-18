@@ -1,6 +1,7 @@
+import com.specificlanguages.mps.MainBuild
+
 plugins {
-    id("com.specificlanguages.mps") version "1.9.0"
-    id("com.specificlanguages.jbr-toolchain") version "1.0.1"
+    id("com.specificlanguages.mps") version "2.1.0"
     `maven-publish`
     signing
     id("com.gradleup.nmcp") version "1.6.1"
@@ -13,8 +14,8 @@ repositories {
 }
 
 dependencies {
-    mps("com.jetbrains:mps:2025.1.1")
-    jbr("com.jetbrains.jdk:jbr_jcef:21.0.8-b1138.52")
+    mps("com.jetbrains:mps:2026.1")
+    jbr("com.jetbrains.mps:mps-jbr:2026.1")
 }
 
 mpsDefaults {
@@ -22,16 +23,22 @@ mpsDefaults {
 }
 
 group = "com.specificlanguages.scope-cache"
-version = "8.0.0"
+version = "9.0.0"
 
 // Empty jar for fulfilling Maven Central requirements
-val sourcesJar by tasks.registering(Jar::class) {
+val sourcesJar = tasks.register("sourcesJar", Jar::class) {
     archiveClassifier = "sources"
 }
 
 // Empty jar for fulfilling Maven Central requirements
-val javadocJar by tasks.registering(Jar::class) {
+val javadocJar = tasks.register("javadocJar", Jar::class) {
     archiveClassifier = "javadoc"
+}
+
+val mainBuild = mpsBuilds.create<MainBuild>("main") {
+    buildFile = layout.projectDirectory.file("build.xml")
+    buildSolutionDescriptor = layout.projectDirectory.file("solutions/com.spclngs.scopecache.build/com.spclngs.scopecache.build.msd")
+    buildArtifactsDirectory = layout.buildDirectory.dir("artifacts/com.spclngs.scope-cache")
 }
 
 publishing {
