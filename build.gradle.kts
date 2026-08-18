@@ -3,7 +3,8 @@ plugins {
     id("com.specificlanguages.jbr-toolchain") version "1.0.1"
     `maven-publish`
     signing
-    id("com.gradleup.nmcp").version("0.0.8")
+    id("com.gradleup.nmcp") version "1.6.1"
+    id("com.gradleup.nmcp.aggregation") version "1.6.1"
 }
 
 repositories {
@@ -76,14 +77,16 @@ publishing {
 
 signing {
     sign(publishing.publications)
-    setRequired({ gradle.taskGraph.hasTask("publish") })
 }
 
-nmcp {
-    // nameOfYourPublication must point to an existing publication
-    publish("mpsPlugin") {
+nmcpAggregation {
+    centralPortal {
         username = providers.gradleProperty("sonatypeCentralUsername")
         password = providers.gradleProperty("sonatypeCentralPassword")
-        publicationType = "USER_MANAGED"
+        publishingType = "USER_MANAGED"
     }
+}
+
+dependencies {
+    nmcpAggregation(project)
 }
